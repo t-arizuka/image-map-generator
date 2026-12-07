@@ -1,5 +1,6 @@
 'use strict';
 const $=id=>document.getElementById(id), NS='http://www.w3.org/2000/svg';
+$('copyright-year').textContent=String(Math.max(2026,new Date().getFullYear()));
 let image=null, areas=[], active=-1, drawing=false, draft=null, drag=null, preview=false, settingsOpen=false, svg=null, scene=null, token=0;
 const defaults=()=>({shape:'poly',coords:[],href:'',title:'',target:'_self',opacityOn:false,opacity:60,outlineOn:false,color:'#ffffff',width:3,duration:.3});
 const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));const num=n=>Math.round(n*100)/100;
